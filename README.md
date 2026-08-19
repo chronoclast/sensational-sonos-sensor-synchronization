@@ -1,3 +1,5 @@
+
+
 # Sensational Sonos Sensor Synchronization
 
 ## Introduction
@@ -64,7 +66,7 @@ As said, in this project we will be using a Sonos HTTP API (more info on the spe
 
 ### Sensor Node
 
-The next part consists on configuring the sensor node, i.e. a WiFi development kit connected to a set of sensors. In this case, we will use two: A PIR sensor, which detects presence, and a magnetic switch, which will be triggered when the door opens. This node will send the readings to the cloud, so the script running on the single-board computer can retrieve them remotely an fire HTTP requests to the Sonos speaker.
+The next part consists on configuring the sensor node, i.e. a WiFi development kit connected to a set of sensors. In this case, we will use two: A PIR sensor, which detects presence, and a magnetic switch, which will be triggered when the door opens. This node will send the readings to the cloud, so the script running on the single-board computer can retrieve them remotely and fire HTTP requests to the Sonos speaker.
 
 **Select your WiFi _devkit_ from the list below**, and follow the instructions:
 
